@@ -135,7 +135,7 @@ Installers will be created in the `release/` directory.
 
 ## Contributing
 
-Contributions are welcome! Please open an issue first to discuss what you'd like to change.
+This project is shared as-is for personal use and reference, and I'm not actively accepting pull requests or maintaining new features. Because it is MIT-licensed, you are welcome to fork the repository and build your own version!
 
 ## Support This Project
 
